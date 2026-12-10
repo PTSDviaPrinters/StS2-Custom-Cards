@@ -5,5 +5,12 @@
   "THE_FOOL_CARD.title": "The Fool",
   "THE_FOOL_CARD.description": "Exhaust.\nPlay the last card you played again.",
   "THE_FOOL_CARD.upgrade.description": "Exhaust.\nPlay the last card you played again.\nGain 1 [gold]Energy[/gold].",
-  "THE_FOOL_CARD.flavor": "The cards are a mirror. Laugh, and they laugh back."
+  "THE_FOOL_CARD.flavor": "The cards are a mirror. Laugh, and they laugh back.",
+  "SPRING_CLEANING_CARD.title": "Spring Cleaning",
+  "SPRING_CLEANING_CARD.description": "[gold]Exhaust[/gold] 2 cards from your [gold]draw pile[/gold].\n[gold]Exhaust[/gold] 2 cards from your [gold]discard pile[/gold].",
+  "SPRING_CLEANING_CARD.upgrade.description": "[gold]Exhaust[/gold] up to 2 cards from your [gold]draw pile[/gold].\n[gold]Exhaust[/gold] up to 2 cards from your [gold]discard pile[/gold].",
+  "SPRING_CLEANING_CARD.flavor": "Sweep out the dead weight before it trips you.",
+  "BURDEN_BEARER_CARD.title": "Burden Bearer",
+  "BURDEN_BEARER_CARD.description": "Take up to {Cards} [gold]Status[/gold] cards from a teammate into your draw pile.",
+  "BURDEN_BEARER_CARD.flavor": "Their trash, your treasure."
 }

@@ -2,8 +2,8 @@
   "id": "Sts2CustomCards",
   "name": "StS2 Custom Cards",
   "author": "Toby",
-  "description": "Custom card collection for Slay the Spire 2 — including the multiplayer card 'Protect Me Squire!'.",
-  "version": "0.1.0",
+  "description": "Custom card collection for Slay the Spire 2 — Protect Me Squire!, The Fool, Spring Cleaning, Burden Bearer.",
+  "version": "0.2.0",
   "has_pck": true,
   "has_dll": true,
   "affects_gameplay": true
