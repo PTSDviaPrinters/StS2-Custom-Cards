@@ -1,0 +1,9 @@
+{
+  "title": "John Colton's Cardpack",
+  "description": "[b]John Colton's Cardpack[/b] adds two colorless cards to Slay the Spire 2.\n\n[h3]Spring Cleaning[/h3]\n[b]2 energy · Skill · Colorless · Uncommon[/b]\nExhaust 2 cards from your draw pile.\nExhaust 2 cards from your discard pile.\n[b]Upgraded:[/b] choose [i]up to[/i] 2 cards from each pile instead of exactly 2.\n\n[h3]Burden Bearer[/h3]\n[b]1 energy · Skill · Colorless · Uncommon · Multiplayer[/b]\nTake up to 5 [b]Status[/b] cards from a teammate into your draw pile.\n[b]Upgraded:[/b] costs 0.\n\n[hr][/hr]\nBoth cards are in the colorless card pool and can appear in any run.\n\nSource code and bug reports: https://github.com/PTSDviaPrinters/StS2-Custom-Cards",
+  "visibility": "private",
+  "changeNote": "Initial release: Spring Cleaning and Burden Bearer.",
+  "tags": ["Cards"],
+  "dependencies": [],
+  "contentDescriptors": []
+}

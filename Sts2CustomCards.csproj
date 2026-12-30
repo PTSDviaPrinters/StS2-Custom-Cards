@@ -12,6 +12,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- Cardpack/ is a separate mod project with its own csproj; keep it out of this build. -->
+    <Compile Remove="Cardpack/**" />
+    <Compile Remove="Cardpack/**/*.cs" />
+    <None Remove="Cardpack/**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Reference Include="sts2">
       <HintPath>$(Sts2DataDir)/sts2.dll</HintPath>
       <Private>false</Private>

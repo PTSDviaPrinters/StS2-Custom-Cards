@@ -149,7 +149,14 @@ public static class CardSelfTest
                      { ModelDb.Card<SpringCleaningCard>(), ModelDb.Card<BurdenBearerCard>() })
             {
                 string desc;
-                try { desc = model.Description.GetFormattedText(); }
+                try
+                {
+                    // Real rendering injects DynamicVars before formatting (CardModel.GetDescriptionForPile),
+                    // so do the same or {Cards} blows up in SmartFormat.
+                    MegaCrit.Sts2.Core.Localization.LocString loc = model.Description;
+                    model.DynamicVars.AddTo(loc);
+                    desc = loc.GetFormattedText();
+                }
                 catch (Exception ex) { desc = "<loc error: " + ex.Message + ">"; }
                 Check($"loc for {model.Id.Entry}", !desc.StartsWith("<loc error"),
                     desc.Replace("\n", " | "));

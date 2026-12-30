@@ -1,0 +1,11 @@
+{
+  "id": "JohnColtonsCardpack",
+  "name": "John Colton's Cardpack",
+  "author": "John Colton",
+  "description": "Two colorless cards: Spring Cleaning and Burden Bearer.",
+  "version": "1.0.0",
+  "has_pck": true,
+  "has_dll": true,
+  "affects_gameplay": true,
+  "min_game_version": "0.114.0"
+}

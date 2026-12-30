@@ -1,0 +1,9 @@
+{
+  "CARDPACK_SPRING_CLEANING_CARD.title": "Spring Cleaning",
+  "CARDPACK_SPRING_CLEANING_CARD.description": "[gold]Exhaust[/gold] 2 cards from your [gold]draw pile[/gold].\n[gold]Exhaust[/gold] 2 cards from your [gold]discard pile[/gold].",
+  "CARDPACK_SPRING_CLEANING_CARD.upgrade.description": "[gold]Exhaust[/gold] up to 2 cards from your [gold]draw pile[/gold].\n[gold]Exhaust[/gold] up to 2 cards from your [gold]discard pile[/gold].",
+  "CARDPACK_SPRING_CLEANING_CARD.flavor": "Sweep out the dead weight before it trips you.",
+  "CARDPACK_BURDEN_BEARER_CARD.title": "Burden Bearer",
+  "CARDPACK_BURDEN_BEARER_CARD.description": "Take up to {Cards} [gold]Status[/gold] cards from a teammate into your draw pile.",
+  "CARDPACK_BURDEN_BEARER_CARD.flavor": "Their trash, your treasure."
+}
