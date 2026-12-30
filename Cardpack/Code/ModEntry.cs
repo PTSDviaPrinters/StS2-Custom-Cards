@@ -50,7 +50,7 @@ public static class ModEntry
         LocString desc = card.Description;
         card.DynamicVars.AddTo(desc);
         CardPoolModel? colorless = System.Linq.Enumerable.FirstOrDefault(ModelDb.AllCardPools, p => p is ColorlessCardPool);
-        bool inPool = colorless != null && colorless.AllCardIds.Contains(card.Id);
+        bool inPool = colorless != null && System.Linq.Enumerable.Any(colorless.AllCardIds, id => id == card.Id);
         Log.Info($"[JohnColtonsCardpack] {card.Id} -> '{card.Title}' inColorlessPool={inPool} | {desc.GetFormattedText().Replace("\n", " / ")}");
     }
 }
