@@ -5,7 +5,7 @@ cd "$(dirname "$0")/.."
 
 dotnet build Cardpack/JohnColtonsCardpack.csproj -c Release
 
-mkdir -p workshop/content
+mkdir -p workshop/content workshop/previews
 cp Cardpack/bin/Release/net9.0/JohnColtonsCardpack.dll \
    Cardpack/bin/Release/net9.0/JohnColtonsCardpack.pck \
    Cardpack/JohnColtonsCardpack.json \
